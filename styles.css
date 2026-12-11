@@ -913,3 +913,31 @@ button { font: inherit; }
  .ptv-install-dialog-inner { padding:28px 22px; }
 }
 @media (prefers-reduced-motion:reduce) { .shop-category { transition:none; } }
+
+/* Book-first homepage and book landing page */
+.hero-book-buttons { flex-direction: column; max-width: 26rem; gap: 12px; }
+.btn.primary.book-sample-button { background: #ffa328; color: #180d03; }
+.book-sample-button:hover { filter: brightness(1.08); }
+.book-sample-button:focus-visible, .ptv-book-actions .btn:focus-visible {
+  outline: 2px solid #fff5db;
+  outline-offset: 4px;
+}
+.support-install { color: inherit; cursor: pointer; font: inherit; }
+.ptv-book-page { background: radial-gradient(ellipse at 32% 17%, #3d220f, #100b08 54%, #080808 80%); }
+.ptv-book-main { width: min(980px, calc(100% - 40px)); margin-inline: auto; padding-block: clamp(24px, 6vw, 72px); }
+.ptv-book-intro { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 6vw, 70px); }
+.ptv-book-cover { display: block; width: 100%; height: auto; max-width: 295px; margin-inline: auto; border-radius: 5px; box-shadow: 0 14px 44px #0009; }
+.ptv-book-byline { color: #ffca89; font-size: .88rem; font-weight: 700; letter-spacing: .06em; }
+.ptv-book-copy h1 { margin: .2em 0 .12em; font-size: clamp(2.4rem, 6vw, 4.35rem); line-height: 1; }
+.ptv-book-copy h1 span { color: #ffa328; }
+.ptv-book-copy p, .ptv-book-inside p { line-height: 1.55; }
+.ptv-book-subtitle { font-size: clamp(1.05rem, 2.3vw, 1.42rem); font-weight: 700; margin-bottom: .75rem; }
+.ptv-book-actions { display: grid; gap: 10px; margin-block: 20px 11px; }
+.ptv-book-actions .btn { min-width: 0; }
+.ptv-book-note { color: #e2cbb2; font-size: .88rem; }
+.ptv-book-inside { border-top: 1px solid #7f4c24; padding-top: 20px; margin-top: 36px; }
+.ptv-book-inside h2 { margin-bottom: .35rem; }
+@media (max-width: 620px) {
+  .ptv-book-intro { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .ptv-book-cover { width: min(50vw, 176px); }
+}
