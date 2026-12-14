@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://pathtovenus.com/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://pathtovenus.com/book.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://pathtovenus.com/blog/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://pathtovenus.com/blog/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://pathtovenus.com/store.html</loc></url>
   <url><loc>https://pathtovenus.com/contact.html</loc></url>
   <url><loc>https://pathtovenus.com/blog/could-humans-live-in-venus-clouds.html</loc></url>
@@ -32,5 +32,9 @@
   <url>
     <loc>https://pathtovenus.com/blog/does-venus-have-lightning.html</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://pathtovenus.com/blog/did-venus-ever-have-oceans.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
